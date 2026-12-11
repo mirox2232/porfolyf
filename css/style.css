@@ -473,3 +473,14 @@ a {
     width: 100%;
   }
 }
+.empty-tasks-msg {
+  width: 100%;
+  max-width: 1120px;
+  margin: 24px auto 48px;
+  padding: 20px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius, var(--r, 14px));
+  color: var(--muted);
+  text-align: center;
+}
