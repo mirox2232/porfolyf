@@ -29,7 +29,7 @@
 }
 
 /* Сброс внешних и внутренних отступов и единый расчёт размеров элементов */
-* { box-sizing: border-box; margin: 0; padding: 0; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 /* Плавная прокрутка при переходе по якорным ссылкам (#about, #sections и др.) */
 html { scroll-behavior: smooth; }
 
@@ -55,17 +55,11 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
-/* Внутренний ряд шапки: заменяем height на min-height, чтобы шапка растягивалась при переносе строк */
+/* Внутренний ряд шапки: логотип слева, меню и кнопки справа */
 .header-inner {
-  min-height: 68px; 
-  padding: 10px 24px;
-  display: flex; 
-  align-items: center; 
-  justify-content: space-between; 
-  gap: 16px;
+  min-height: 68px; padding: 10px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
 }
-
-/* ... остальной код без изменений ... */
 
 /* Общие стили рамки и фона для логотипа и кнопки темы */
 .brand, .icon-btn {
@@ -76,13 +70,13 @@ body {
 /* Логотип моноширинным шрифтом */
 .brand {
   font: 500 .95rem 'JetBrains Mono', monospace;
-  color: var(--accent); text-decoration: none; padding: 6px 10px;
+  color: var(--accent); text-decoration: none; padding: 6px 10px; flex-shrink: 0;
 }
 
 /* Навигация и блок действий в шапке */
 .nav, .header-actions { display: flex; align-items: center; }
 .nav { gap: 28px; }
-.header-actions { gap: 8px; }
+.header-actions { gap: 8px; flex-shrink: 0; }
 
 /* Пункты навигационного меню */
 .nav-link {
@@ -230,28 +224,19 @@ body {
 .footer-name { font-weight: 600; font-size: .95rem; }
 .footer-links { display: flex; gap: 24px; }
 
+/* Адаптация под планшеты и узкие экраны */
+@media (max-width: 860px) {
+  .hero-grid, .section-grid, .purpose-cards { grid-template-columns: 1fr; }
+  .section-label { position: static; }
+}
+
 @media (max-width: 680px) {
-  .header-inner {
-    flex-wrap: wrap; /* разрешаем элементам шапки красиво переноситься */
-    padding: 12px 16px;
-  }
-  .nav { 
-    order: 3; /* опускаем меню второй строкой под логотип и кнопку темы */
-    width: 100%; 
-    gap: 12px; 
-    flex-wrap: wrap; 
-    padding-top: 8px;
-    border-top: 1px solid var(--border);
-  }
+  .header-inner { flex-wrap: wrap; padding: 12px 16px; gap: 10px; }
+  .nav { order: 3; width: 100%; gap: 8px 14px; flex-wrap: wrap; }
   .hero-content, .section-body { padding: 22px; }
   .avatar-box { width: 140px; }
 }
 
-@media (max-width: 680px) {
-  .hero-content, .section-body { padding: 22px; }
-  .avatar-box { width: 140px; }
-  .nav { gap: 12px; flex-wrap: wrap; }
-}
 /* Жёсткая высота 800px с защитой от перебивания и сжатия */
 model-viewer {
   display: block;
@@ -276,3 +261,4 @@ model-viewer {
   border-radius: 12px;
   text-align: center; /* или left, если ближе к стилю карточки */
 }
+```[cite: 1]
