@@ -15,7 +15,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <!-- Подключение внешнего файла стилей CSS -->
   <link rel="stylesheet" href="css/style.css" />
-
 </head>
 <body>
   <!-- Шапка и навигационное меню: верхняя панель с логотипом, ссылками и кнопкой темы -->
@@ -76,7 +75,9 @@
 
         <!-- Боковой блок с фотографией / аватаром автора -->
         <aside class="avatar-side-card" aria-label="Аватар автора">
-          <div class="avatar-box"><img src="images/gigi.jpg" alt="Талғат Мирас" /></div>
+          <div class="avatar-box">
+            <img src="images/gigi.jpg" alt="Талғат Мирас" />
+          </div>
           <div class="avatar-caption">
             <span class="avatar-name">Талғат Мирас</span>
           </div>
@@ -95,7 +96,8 @@
         <!-- Основной текст раздела и теги навыков -->
         <div class="section-body">
           <p class="lead-text" id="aboutLead">
-            Я студент 2-го курса ПТК (специальность Web-2-1-135). Занимаюсь созданием сайтов и макетов, умею делать 3D-модели в Blender, но в написании кода пока еще новичок. Выйграл 1 этап в хакатонге 1 место взяли.</p>
+            Я студент 2-го курса ПТК (специальность Web-2-1-135). Занимаюсь созданием сайтов и макетов, умею делать 3D-модели в Blender, но в написании кода пока еще новичок. Выйграл 1 этап в хакатонге 1 место взяли.
+          </p>
           <p class="body-text" id="aboutDesc">
             Моя специальность объединяет фронтенд-разработку и проектирование пользовательского опыта. В работе придерживаюсь принципа «ничего лишнего»: каждый элемент на странице должен решать конкретную задачу и оставаться доступным на любом устройстве.
           </p>
@@ -143,7 +145,7 @@
       </div>
     </section>
 
-    <!-- Навигационный обзор разделов сайта: отображается как обычный текст без перехода по клику -->
+    <!-- Навигационный обзор разделов сайта -->
     <section id="sections" class="section container">
       <div class="section-grid">
         <div class="section-label">
@@ -151,7 +153,6 @@
         </div>
 
         <div class="section-body">
-          <!-- Список карточек с порядковым номером и описанием (не ссылки) -->
           <div class="directory-list">
             <div class="directory-item">
               <div class="dir-left">
@@ -167,7 +168,7 @@
               <div class="dir-left">
                 <span class="dir-index">02</span>
                 <div>
-                  <h3 class="dir-title">Мой работы за 1 семестр</h3>
+                  <h3 class="dir-title">Мои работы за 1 семестр</h3>
                   <p class="dir-sub">Word 2010, Figma, Blender 3d, Html, Css, JavaScript</p>
                 </div>
               </div>
@@ -206,8 +207,8 @@
         <p class="footer-note">Личное портфолио · Сделано с вниманием к деталям</p>
       </div>
       <div class="footer-links">
-        <p class="footer-name" id="footerName">Wed-2-135</p>
-        <p class="footer-name" id="footerName">Сайт является учебным проектом.2026</p>
+        <p class="footer-name">Wed-2-135</p>
+        <p class="footer-name">Сайт является учебным проектом. 2026</p>
       </div>
     </div>
   </footer>
