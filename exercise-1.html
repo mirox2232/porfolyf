@@ -83,11 +83,13 @@
     }
 
     .empty-tasks-msg {
-      margin: 24px 0 48px;
+      width: 100%;
+      max-width: 1120px;
+      margin: 24px auto 48px;
       padding: 20px 24px;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--r);
+      border-radius: var(--radius, var(--r, 14px));
       color: var(--muted);
       text-align: center;
     }
@@ -1809,7 +1811,7 @@
       </div>
     </section>
 
-    <p id="emptyTasksMsg" class="empty-tasks-msg container" style="display: none;">
+    <p id="emptyTasksMsg" class="empty-tasks-msg" style="display: none;">
       По вашему запросу ничего не найдено. Попробуйте изменить ключевое слово или выбрать другой раздел.
     </p>
   </main>
